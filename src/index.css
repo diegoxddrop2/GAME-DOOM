@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Share+Tech+Mono&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-retro: "Press Start 2P", "Courier New", Courier, monospace;
+  --font-mono: "Share Tech Mono", monospace;
+}
+
+/* Custom retro styling utilities */
+.image-render-pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+@keyframes pulse-fast {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 0.7; }
+}
+
+.animate-pulse-fast {
+  animation: pulse-fast 1s infinite;
+}

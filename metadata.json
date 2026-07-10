@@ -1,0 +1,6 @@
+{
+  "name": "Retro 3D FPS",
+  "description": "A classic 1993 DOOM-inspired retro 3D First Person Shooter built with Three.js. Navigate a procedural maze, defeat billboard imps, use a classic screen-space shotgun, and survive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
